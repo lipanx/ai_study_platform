@@ -1,0 +1,12 @@
+{
+  "_": "Реестр курсов платформы. Каждый курс — набор своих registry.json/curriculum.json/modules/sources под своим root. Курс по умолчанию живёт прямо в data/, новые — в data/courses/<id>/. Как добавить курс — см. README.md.",
+  "default": "course-1",
+  "courses": [
+    {
+      "id": "course-1",
+      "title": "Мой курс",
+      "root": "data",
+      "registry": "data/registry.json"
+    }
+  ]
+}
